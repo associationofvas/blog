@@ -7,7 +7,7 @@ img: Part-3.jpeg # Add image post (optional)
 tags: lifecycle vabusiness virtualassistant vatitle # add tag
 ---
 
-When it comes to your virtual assistant title or trying to come up with another name for virtual assistant there is more than you think to consider. Part one of this four-part series was, _[Do you understand what it truly means to assist someone by starting a virtual assistant business?](https://associationofvas.com/blog/determining-if-being-a-virtual-assistant-is-right-for-you-pt-1){:target="_blank"}_ In part two we asked the question, _[Are you tired of serving clients as a virtual assistant?](https://associationofvas.com/blog/determining-if-being-a-virtual-assistant-is-right-for-you-pt-2){:target="_blank"}_
+When it comes to your virtual assistant title or trying to come up with another name for virtual assistant there is more than you think to consider. Part one of this four-part series was, _[Do you understand what it truly means to assist someone by starting a virtual assistant business?]({{ site.baseurl }}/determining-if-being-a-virtual-assistant-is-right-for-you-pt-1)_ In part two we asked the question, _[Are you tired of serving clients as a virtual assistant?]({{ site.baseurl }}/determining-if-being-a-virtual-assistant-is-right-for-you-pt-2)_
 
 The next question in the series is:
 
@@ -25,6 +25,6 @@ There are plenty of clients, colleagues, and associates who respect what you do 
 
 What is your virtual assistant title? Have you tried coming up with another name for virtual assistant but have found you have to explain what you do? Be proud of your Virtual Assistant title! Also, don’t be afraid to add to your title. Add your specializations, certifications, and those you are trained to work for and with.
 
-We know VAs are an integral part of business. This is an association where you are valued by your peers and clients for the work you do. The [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"} is proud to support, elevate, and uplift virtual assistants. If you are trying to determine if being a VA is right for you we invite you to [join now as a founding member](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} to discuss your opportunities and options.
+We know VAs are an integral part of business. This is an association where you are valued by your peers and clients for the work you do. The [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} is proud to support, elevate, and uplift virtual assistants. If you are trying to determine if being a VA is right for you we invite you to join now as a founding member to discuss your opportunities and options.
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

@@ -37,4 +37,4 @@ It isn't always easy. I love having the flexibility to rearrange my schedule whe
 
 It is truly a blessing; a real gift and if a person is given the opportunity to work at home with children, I really think it's worth trying to see what it's like and/or how well it could work for them. - Alicia
 
-Share your best summer stories and tips with VAs in the [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"}. [Join now](https://associationofvas.com/){:target="_blank"} and become part of a community of like-minded individuals sharing the same joys and struggles as you!
+Share your best summer stories and tips with VAs in the [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"}. Join now and become part of a community of like-minded individuals sharing the same joys and struggles as you!

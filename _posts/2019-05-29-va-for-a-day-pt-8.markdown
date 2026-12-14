@@ -14,7 +14,7 @@ Jackie is a highly professional Executive Assistant providing ongoing business s
 With over 15 years’ experience of high-level business administration, Jackie is sure to be one step ahead in planning as well as anticipating your needs.
 
 __Connect With Me:__
-* Website: [a2zva.com](https://a2zva.com/){:target="_blank"}
+* Website: a2zva.com
 
 __Why I recommend AVA:__
 The community, the support, it is everything you need to start your own business.

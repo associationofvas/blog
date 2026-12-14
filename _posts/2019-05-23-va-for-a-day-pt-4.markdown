@@ -13,7 +13,7 @@ I help coaches and leaders launch and run podcasts, and manage the operations si
 
 __Connect With Me:__
 * LinkedIn: [linkedin.com/in/christy-bohrer-mba-aa3a6568](https://www.linkedin.com/in/christy-bohrer-mba-aa3a6568/){:target="_blank"}
-* Website: [christybohrer.com](https://christybohrer.com/){:target="_blank"}
+* Website: christybohrer.com
 
 Why I would recommend AVA: It is made up of some of the most talented and dynamic VA leaders in the industry and they are constantly working to help every member truly succeed.
 

@@ -19,13 +19,13 @@ We’ll be hearing what our four founding AVA members, Katie, Heather, Alicia, a
 
 __Summer Client Routines__
 
-Katie Ehle of [Ekklesia Marketing](https://www.ekklesiamarketing.com){:target="_blank"} hasn’t had to change her client routine thanks to a dual flexible home life. “I have a fantastic husband and his job is very flexible so he can work from home any time.”
+Katie Ehle of Ekklesia Marketing hasn’t had to change her client routine thanks to a dual flexible home life. “I have a fantastic husband and his job is very flexible so he can work from home any time.”
 
 As a project manager it’s no surprise Heather Nitch of [Do It the Write Way](https://www.linkedin.com/in/heathernitchdoitthewriteway/){:target="_blank"} doesn’t have to change her client routine. “I do not change my schedule. I set my work hours during the summer to account for check-in calls and other video conferencing scheduled.”
 
-Alicia Peterkin of [New Methods Consulting](https://newmethodsconsulting.com/){:target="_blank"} credits having awesome clients and providing a way to stay connected as the reason she doesn’t change her client routines. “I simply let them know if I am stepping out for a while and let them know that I have my phone and can be reached if I'm truly needed via usual means (varies per client).  My clients are really awesome with understanding that my time is mine to be spent as I'd like and that it will not in any way take away from the support I provide to them each day.”
+Alicia Peterkin of New Methods Consulting credits having awesome clients and providing a way to stay connected as the reason she doesn’t change her client routines. “I simply let them know if I am stepping out for a while and let them know that I have my phone and can be reached if I'm truly needed via usual means (varies per client).  My clients are really awesome with understanding that my time is mine to be spent as I'd like and that it will not in any way take away from the support I provide to them each day.”
 
-[Working Mama Media](http://www.workingmamamedia.com){:target="_blank"} owner, Keisha Page says now that her children are older she doesn’t have to. However, when they were younger her strategy was, “I would schedule client meetings at times when my husband could be home so I could shut myself in the bedroom.”
+Working Mama Media owner, Keisha Page says now that her children are older she doesn’t have to. However, when they were younger her strategy was, “I would schedule client meetings at times when my husband could be home so I could shut myself in the bedroom.”
 
 __Summer Client Challenges__
 
@@ -52,4 +52,4 @@ If you find yourself in the ultra productivity group but don’t want the summer
 
 Working with the right clients and having appropriate boundaries for both your clients and children seem to be the running theme to the success of these virtual assistants. Remember there is no right or wrong way to work with your clients. However, with the wrong clients and no boundaries it can seem that nothing is going right and it can feel wrong.
 
-Share your best summer stories and tips with VAs in the [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"}. [Join now](https://associationofvas.com/){:target="_blank"} and become part of a community of like-minded individuals sharing the same joys and struggles as you! Have grown children (like me!) or no children at all? We still have plenty of like-minded members from all over the world to share your story with.
+Share your best summer stories and tips with VAs in the [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"}. Join now and become part of a community of like-minded individuals sharing the same joys and struggles as you! Have grown children (like me!) or no children at all? We still have plenty of like-minded members from all over the world to share your story with.

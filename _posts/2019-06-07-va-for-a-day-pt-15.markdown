@@ -12,7 +12,7 @@ tags: # add tag
 I am a virtual assistant /excel data analyst helping business owners take control. I love a challenge and finding solutions to others problems, big and small. I have an accounting degree, certifications in payroll processing and excel certification
 
 __Connect With Me:__
-* Website: [thevirtualsuccess.com](https://thevirtualsuccess.com/){:target="_blank"}
+* Website: thevirtualsuccess.com
 
 __Why I recommend AVA:__
 I love the feeling of having others on your team, not working against you. The advise and suggestions from the members has been invaluable. I can not thank the members enough for all they have done!

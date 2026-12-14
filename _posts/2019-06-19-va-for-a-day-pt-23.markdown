@@ -12,7 +12,7 @@ tags: # add tag
 I provide Executive Virtual Assistance to busy entrepreneurs and real estate professionals, taking care of the administrative details so you can focus on doing what you love and growing your business.
 
 __Connect With Me:__
-* Website: [executiveonlinesolutions.com](https://www.executiveonlinesolutions.com/){:target="_blank"}
+* Website: executiveonlinesolutions.com
 
 __Why I recommend AVA:__
 AVA is a wonderful group of extremely supportive VA's. There's always someone there with an answer to a question or help to solve a problem.

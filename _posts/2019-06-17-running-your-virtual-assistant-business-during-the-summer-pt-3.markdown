@@ -19,11 +19,11 @@ __Disconnecting On Vacation__
 
 Only one of the VAs we interviewed, Heather Nitch of [Do It the Write Way](https://www.linkedin.com/in/heathernitchdoitthewriteway/){:target="_blank"}, says she never works on vacation.
 
-Work doesn’t always have to be about clients. Katie Ehle of [Ekklesia Marketing](https://www.ekklesiamarketing.com){:target="_blank"} uses this time for her own business. “I work during the kids nap time and nights. Usually I don't do client work during vacations but I will catch up on my business stuff (bookkeeping, blogging, social media/content schedule etc.).”
+Work doesn’t always have to be about clients. Katie Ehle of Ekklesia Marketing uses this time for her own business. “I work during the kids nap time and nights. Usually I don't do client work during vacations but I will catch up on my business stuff (bookkeeping, blogging, social media/content schedule etc.).”
 
-Alicia Peterkin of [New Methods Consulting](https://newmethodsconsulting.com/){:target="_blank"} makes it a point to check-in online but knows how to prioritize. “If there is a pressing project going on for a client, I make it a point to check my emails at the end of my day with my family.  So they are in bed or watching tv by that point.  Anything that is important gets dealt with, anything not important gets left until I am officially back in the office.”
+Alicia Peterkin of New Methods Consulting makes it a point to check-in online but knows how to prioritize. “If there is a pressing project going on for a client, I make it a point to check my emails at the end of my day with my family.  So they are in bed or watching tv by that point.  Anything that is important gets dealt with, anything not important gets left until I am officially back in the office.”
 
-Disconnecting can be challenging, but Keisha Page [Working Mama Media](http://www.workingmamamedia.com){:target="_blank"} uses the morning not to take away from family time. “I usually wake up early to check mail and handle any issues BEFORE the rest of the family is up. I'll check in once or twice more during the day.”
+Disconnecting can be challenging, but Keisha Page Working Mama Media uses the morning not to take away from family time. “I usually wake up early to check mail and handle any issues BEFORE the rest of the family is up. I'll check in once or twice more during the day.”
 
 __Vacation Systems In Place__
 
@@ -45,4 +45,4 @@ Heather - “I have only had one emergency situation arise and I was able to man
 
 Alicia - “Once and that was because of the type of client I had.  They didn't respect boundaries and although we had agreed on a plan of me checking emails at the end of each night and also that I could be texted or called in an emergency, they were calling and texting about every little thing.  My advice would be stand your ground - we give a lot of ourselves to our clients so we NEED that time and we need to set the parameters.  It was at this point that I asked a team member to be the point of contact in instances where I'd really like to tune out.”
 
-Share your best summer stories and tips with VAs in the [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"}. [Join now](https://associationofvas.com/){:target="_blank"} and become part of a community of like-minded individuals sharing the same joys and struggles as you!
+Share your best summer stories and tips with VAs in the [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"}. Join now and become part of a community of like-minded individuals sharing the same joys and struggles as you!

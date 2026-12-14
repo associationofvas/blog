@@ -19,6 +19,6 @@ Make a career fair out of it and while you’re searching for the best clients l
 
 The Association of Virtual Assistants is ready to assist you in getting clients. We can provide you feedback, focus groups, and even client leads. The AVA takes the overwhelm out of getting clients.
 
-[Joining the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} also comes with its privileges and support specifically for you, the VA. Take advantage of all the privileges and benefits that come with being a VA!
+Joining the Association of Virtual Assistants also comes with its privileges and support specifically for you, the VA. Take advantage of all the privileges and benefits that come with being a VA!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

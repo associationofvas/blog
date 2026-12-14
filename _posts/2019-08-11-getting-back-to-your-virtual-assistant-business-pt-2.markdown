@@ -34,4 +34,4 @@ Lee Edralinda is a virtual assistant, online business manager, and web designer.
 
 She is the founder of Virtualee that provides services to female coaches and course creators, and she has an amazing team behind her. To know more about her and the services that she provides, visit [http://www.virtualee.co](http://www.virtualee.co){:target="_blank"} or [https://www.facebook.com/virtualee.co/](https://www.facebook.com/virtualee.co/){:target="_blank"}.
 
-Want to know more about traveling and share your best tips? [Join the AVA now](https://associationofvas.com/){:target="_blank"} and become a part of the private Slack community!
+Want to know more about traveling and share your best tips? Join the AVA now and become a part of the private Slack community!

@@ -12,7 +12,7 @@ tags: # add tag
 I help premium health and wellness businesses create captivating content so that they can reach their ideal customers, generate more revenue, and gain authority in their industry.
 
 __Connect With Me:__
-* Website: [workingmamamedia.com](https://www.workingmamamedia.com/){:target="_blank"}
+* Website: workingmamamedia.com
 
 __Why I recommend AVA:__
 AVA has given me the opportunity to network with other VA's, to find training so that I can broaden my offerings, and view job opportunities.

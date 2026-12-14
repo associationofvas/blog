@@ -19,8 +19,8 @@ You may have started your business with one goal in mind - make enough money to 
 
 Becoming a member of the Association of Virtual Assistants mean we are not only here to celebrate with you, but to also offer guidance and support. Not only for growing your business but growing as a leader. Walking into the next stage of life and business with confidence that you are not alone. You have an entire association supporting you.
 
-Diversifying your income streams is never just about the money. It’s about how the money allows you to grow as a business owner, as a leader, as a person. When you [join the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} you have joined an association dedicated and founded to grow with you.
+Diversifying your income streams is never just about the money. It’s about how the money allows you to grow as a business owner, as a leader, as a person. When you join the Association of Virtual Assistants you have joined an association dedicated and founded to grow with you.
 
-When you [join the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} we’ll help you find those other income streams, set price points, support your launch, and tell others about your services. Take advantage of all the privileges and benefits that come with being a member of the  AVA!
+When you join the Association of Virtual Assistants we’ll help you find those other income streams, set price points, support your launch, and tell others about your services. Take advantage of all the privileges and benefits that come with being a member of the  AVA!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

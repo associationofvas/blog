@@ -36,8 +36,8 @@ A vast majority of people believe they are a good judge of character, especially
 
 Starting your VA business in secret may not be the best possible scenario. However, it doesn’t mean it can’t work. You’ll just need to get out in person be more innovative online.
 
-If you feel like you do have to start your VA business in secret you’ll need a safe space more than anyone. The [Association of Virtual Assistants](https://associationofvas.com){:target="_blank"} is here to be that safe space for you. Let us support you and out loud!
+If you feel like you do have to start your VA business in secret you’ll need a safe space more than anyone. The [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} is here to be that safe space for you. Let us support you and out loud!
 
-The [Association of Virtual Assistants](https://associationofvas.com){:target="_blank"} is here for you today, tomorrow, and at every stage of your career. [Join](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} the AVA now to get your support.
+The [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} is here for you today, tomorrow, and at every stage of your career. Join the AVA now to get your support.
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

@@ -12,7 +12,7 @@ tags: # add tag
 After a successful career as a director of development and administration, corporate and leisure travel manager, Oxana Romanyuk founded Remote Rockstars, a company that provides expert virtual executive assistant services to individuals, entrepreneurs, and small to medium-sized companies nationwide.
 
 __Connect With Me:__
-* Website: [remoterockstars.com](https://remoterockstars.com/){:target="_blank"}
+* Website: remoterockstars.com
 
 Why I recommend AVA: AVA provides educational resources, supportive community, and professional growth opportunities
 

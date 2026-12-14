@@ -13,7 +13,7 @@ My mission is to serve small business owners, coaches, and health and wellness e
 
 __Connect With Me:__
 * LinkedIn: [linkedin.com/in/tina-mariecreative](https://www.linkedin.com/in/tina-mariecreative/){:target="_blank"}
-* Website: [tina-mariecreative.com](https://tina-mariecreative.com/){:target="_blank"}
+* Website: tina-mariecreative.com
 
 __Why I recommend AVA:__
 AVA  is a community of like-minded virtual assistants all searching for the same thing. Communication, friendship, fun, education and information about the VA industry and all it involves. All of which is found in this wonderful community.  

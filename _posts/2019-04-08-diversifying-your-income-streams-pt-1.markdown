@@ -25,6 +25,6 @@ That’s the dream!
 
 The Association of Virtual Assistants knows that whatever work you’re performing now to run your VA business there is more you can do diversify your income streams. You have a lot to offer. What you know is valuable.
 
-When you [join the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} we’ll help you find those other income streams, set price points, support your launch, and tell others about your services. Take advantage of all the privileges and benefits that come with being a member of the  AVA!
+When you join the Association of Virtual Assistants we’ll help you find those other income streams, set price points, support your launch, and tell others about your services. Take advantage of all the privileges and benefits that come with being a member of the  AVA!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

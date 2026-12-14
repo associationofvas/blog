@@ -7,7 +7,7 @@ img: p2.jpg # Add image post (optional)
 tags: lifecycle virtualassistant startingyourvabusiness vabusiness # add tag
 ---
 
-In the last article we discussed the most common and costly mistakes when you [start your VA business](https://associationofvas.com/blog/starting-your-va-business-pt-1){:target="_blank"}.
+In the last article we discussed the most common and costly mistakes when you [start your VA business]({{ site.baseurl }}/starting-your-va-business-pt-1).
 
 There is so much opportunity ahead and we want you to seize it all! We don’t want you to do it all though.
 
@@ -41,6 +41,6 @@ The key to being a part-time VA is to do what matters most with your time. This 
 
 When you join the Association of Virtual Assistants our goal is not to sell you but to help educate you. You will be provided education, training, and support included in membership! It can be easy to get distracted and lose sight of what is really important. The AVA will help you stay focused to reach your goals!
 
-The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. [Join](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} the AVA now to get your support.
+The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. Join the AVA now to get your support.
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

@@ -36,4 +36,4 @@ __5. Don’t forget to share!__
 
 Take lots of photos and don’t be afraid of posting and sharing. You’ll find that many people want to do what you are doing and until they can they want to live vicariously through you! It’s not only great for you, but it speaks to your business brand, and even the VA industry as a whole. We can embrace remote work and travel as good as any other industry!
 
-Want to know more about traveling and share your best tips? [Join the AVA now](https://associationofvas.com/){:target="_blank"} and become a part of the private Slack community!
+Want to know more about traveling and share your best tips? Join the AVA now and become a part of the private Slack community!

@@ -9,9 +9,9 @@ tags: lifecycle virtualassistant vaemployee vabusiness # add tag
 
 There are privileges to being a virtual assistant vs an employee. This is the final blog post in a four-part series. So far we’ve covered:
 
-- _[Do you understand what it truly means to assist someone by starting a virtual assistant business?](https://associationofvas.com/blog/determining-if-being-a-virtual-assistant-is-right-for-you-pt-1){:target="_blank"}_
-- _[Are you tired of serving clients as a virtual assistant?](https://associationofvas.com/blog/determining-if-being-a-virtual-assistant-is-right-for-you-pt-2){:target="_blank"}_
-- _[Does the virtual assistant title no longer resonate with you?](https://associationofvas.com/blog/determining-if-being-a-virtual-assistant-is-right-for-you-pt-3){:target="_blank"}_
+- _[Do you understand what it truly means to assist someone by starting a virtual assistant business?]({{ site.baseurl }}/determining-if-being-a-virtual-assistant-is-right-for-you-pt-1)_
+- _[Are you tired of serving clients as a virtual assistant?]({{ site.baseurl }}/determining-if-being-a-virtual-assistant-is-right-for-you-pt-2)_
+- _[Does the virtual assistant title no longer resonate with you?]({{ site.baseurl }}/determining-if-being-a-virtual-assistant-is-right-for-you-pt-3)_
 
 The final question to ask yourself is:
 
@@ -25,8 +25,8 @@ Privileges comes with a price and, yes, sometimes even sacrifices. Privileges do
 
 With each privilege and promotion you give yourself as a business owner and entrepreneur you have solved a problem. It also means you have found and are working towards a solution to a new problem.
 
-Becoming a virtual assistant vs an employee comes with privileges, as well as responsibilities and duties. One of our favorite opportunities is to grow as a leader. The [AVA](https://associationofvas.com/){:target="_blank"} will provide education, training, perspectives, and a forum of peers who have gone and are going through similar experiences not solely as a virtual assistant but also as industry leaders.
+Becoming a virtual assistant vs an employee comes with privileges, as well as responsibilities and duties. One of our favorite opportunities is to grow as a leader. The [AVA](https://associationofvas.github.io/){:target="_blank"} will provide education, training, perspectives, and a forum of peers who have gone and are going through similar experiences not solely as a virtual assistant but also as industry leaders.
 
-[Joining the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} also comes with its privileges and support specifically for you, the VA. Take advantage of all the privileges and benefits that come with being a VA!
+Joining the Association of Virtual Assistants also comes with its privileges and support specifically for you, the VA. Take advantage of all the privileges and benefits that come with being a VA!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

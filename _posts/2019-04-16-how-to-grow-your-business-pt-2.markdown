@@ -25,6 +25,6 @@ This is the stage where virtual assistants often implode because they take on ev
 
 As you are thinking of how you grow your business take a very active role. This is your business. Growth can and often does happen when we’re not looking. That type of growth is not sustainable for you personally or professionally.
 
-When you [join the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} you have joined an association dedicated and founded to grow with you. You have the support, assistance, and perspective of those who are in this with and many who have already been where you are.
+When you join the Association of Virtual Assistants you have joined an association dedicated and founded to grow with you. You have the support, assistance, and perspective of those who are in this with and many who have already been where you are.
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

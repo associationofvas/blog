@@ -3,7 +3,7 @@ description: > # this means to ignore newlines until "baseurl:"
   Official blog of the Association of Virtual Assistants
 permalink: ':title'
 baseurl: "/blog" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://associationofvas.github.io" # the base hostname & protocol for your site
 site-twitter: #if your site has a twitter account, enter it here
 
 # Author Settings
@@ -13,10 +13,6 @@ about-author: The mission of the Association of Virtual Assistants is to be the 
 social-instagram: associationofvas # add your Twitter handle
 social-facebook: associationofvas # add your Facbook handle
 social-linkedin: associationofvirtualassistants # add your Linkedin handle
-social-email: 	ask@associationofvas.com # add your Email address
-
-# Disqus
-discus-identifier: associationofvas # add your discus identifier
 
 # Tracker
 analytics: # Google Analytics
@@ -31,4 +27,4 @@ plugins:
 paginate: 8
 paginate_path: "/page/:num"
 
-exclude: ["node_modules", "gulpfile.js", "package.json", "yarn.lock"]
+exclude: ["node_modules", "gulpfile.js", "package.json", "yarn.lock", "README.md", "Gemfile", "Gemfile.lock"]

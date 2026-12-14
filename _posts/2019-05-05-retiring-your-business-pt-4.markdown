@@ -22,8 +22,8 @@ The roadmap to planning for succession (or any emergency) is laid out for you al
 3. List out potential successors. These do not have to come from inside your business.
 4. Keep documents up-to-date, secure, and organized with the right person/people knowing how to access them in the event of an unplanned event.
 
-Join the [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"} and begin to create your roadmap to success. We want retiring your business to be an exciting time in your career and would be honored to celebrate with you!
+Join the [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} and begin to create your roadmap to success. We want retiring your business to be an exciting time in your career and would be honored to celebrate with you!
 
-The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. [Join](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} the AVA now to get your support.
+The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. Join the AVA now to get your support.
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

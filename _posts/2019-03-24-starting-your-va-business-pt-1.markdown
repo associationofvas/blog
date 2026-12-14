@@ -7,9 +7,9 @@ img: p1.jpeg # Add image post (optional)
 tags: lifecycle virtualassistant startingyourvabusiness vabusiness # add tag
 ---
 
-Starting your VA business is an exciting time! We at the [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"} (AVA) love to support and celebrate in the excitement with you! However, we wouldn’t be providing you a service if we didn’t make you aware of some of the most common and costliest mistakes virtual assistants make during this stage.
+Starting your VA business is an exciting time! We at the [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} (AVA) love to support and celebrate in the excitement with you! However, we wouldn’t be providing you a service if we didn’t make you aware of some of the most common and costliest mistakes virtual assistants make during this stage.
 
-During the [life cycle of a virtual assistant](https://associationofvas.com/blog/the-life-cycle-of-a-virtual-assistant){:target="_blank"}, you may start over or pivot in your career. These are also times when you can fall prey to costly mistakes. Remember the stages don’t necessarily go in order.  
+During the [life cycle of a virtual assistant]({{ site.baseurl }}/the-life-cycle-of-a-virtual-assistant), you may start over or pivot in your career. These are also times when you can fall prey to costly mistakes. Remember the stages don’t necessarily go in order.  
 
 __Mistake #1 - Spending too much time thinking of a business name__
 
@@ -24,16 +24,16 @@ __Pro tip: It is unlikely you will have the time and money to devote to getting 
 
 __Mistake #3 - Not knowing your prices__
 
-We’ve taken care of this for you! Here is your guide to VA [Industry Standard Pricing](https://associationofvas.com/industrypricing){:target="_blank"}. Notice that we used the word “guide”. If you need or want to charge more you have the ability to do so. You’re the CEO!
+We’ve taken care of this for you! Here is your guide to VA Industry Standard Pricing. Notice that we used the word “guide”. If you need or want to charge more you have the ability to do so. You’re the CEO!
 
 __Mistake #4 - Making it hard for clients to pay__
 
 Set up your business account and make it easy for clients to pay you! If you are in the United States you can easily get a tax ID using a DBA (doing business as) account. Having business services fees from PayPal or Stripe is the cost of doing business. Make sure your clients can pay you anyway they like. You want to collect money and you want it to be as pain free for the client as possible - meaning it should be so simple they can do it in one click. If you can’t take payment easily you will lose a tremendous amount of business.
 
 
-Starting your VA business is about making money and quickly. When you join the [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"} our goal is not to sell you but to educate you. You will be provided education, training, and support included in membership! We don’t just want you to start your VA business. We want you to stay in business!
+Starting your VA business is about making money and quickly. When you join the [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} our goal is not to sell you but to educate you. You will be provided education, training, and support included in membership! We don’t just want you to start your VA business. We want you to stay in business!
 
 
-The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. [Join](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} the AVA now to get your support.
+The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. Join the AVA now to get your support.
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

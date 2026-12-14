@@ -7,7 +7,7 @@ img: p-2.jpg # Add image post (optional)
 tags: lifecycle virtualassistant vaemployee vabusiness getclients # add tag
 ---
 
-This  stage of how to get clients as a virtual assistant is also referred to as niching. In our last [article](https://associationofvas.com/blog/how-to-get-clients-as-a-virtual-assistant-pt-1){:target="_blank"} we discussed what to do if you don’t feel you’re ready to niche yet.
+This  stage of how to get clients as a virtual assistant is also referred to as niching. In our last [article]({{ site.baseurl }}/how-to-get-clients-as-a-virtual-assistant-pt-1) we discussed what to do if you don’t feel you’re ready to niche yet.
 
 Niching is one of the stages virtual assistants often resist the most. It can seem limiting and as if you are turning away clients when in fact it is just the opposite. Instead of turning away clients you are attracting clients toward you.
 
@@ -28,6 +28,6 @@ If you are coming from administrative or executive assistance into virtual assis
 
 Don’t be afraid to try something new or even take a class. For every action you take it causes a reaction. That reaction could be the opportunity that answers the question of how to get clients as a virtual assistant. The Association of Virtual Assistants is ready to assist you in getting clients and finding your niche.  
 
-[Joining the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} also comes with its privileges and support specifically for you, the VA. Take advantage of all the privileges and benefits that come with being a VA!
+Joining the Association of Virtual Assistants also comes with its privileges and support specifically for you, the VA. Take advantage of all the privileges and benefits that come with being a VA!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

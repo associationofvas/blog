@@ -7,7 +7,7 @@ img: p-3.jpg # Add image post (optional)
 tags: lifecycle virtualassistant vaemployee vabusiness getclients # add tag
 ---
 
-Now that you know how to get clients as a virtual assistant it’s time to grow your book of business. If you missed [Part 1](https://associationofvas.com/blog/how-to-get-clients-as-a-virtual-assistant-pt-1){:target="_blank"} or [Part 2](https://associationofvas.com/blog/how-to-get-clients-as-a-virtual-assistant-pt-2){:target="_blank"} of this blog series I highly suggest reading those first.  
+Now that you know how to get clients as a virtual assistant it’s time to grow your book of business. If you missed [Part 1]({{ site.baseurl }}/how-to-get-clients-as-a-virtual-assistant-pt-1) or [Part 2]({{ site.baseurl }}/how-to-get-clients-as-a-virtual-assistant-pt-2) of this blog series I highly suggest reading those first.  
 
 Once you’ve closed your first client you are on your way towards a full book of business. However, you don’t just want any business. It can be very tempting to accept and work with any client. A decision you will most certainly regret. I know firsthand that there are few worse things than working with the wrong client. It’s not the same as working for an employer you don’t like. There is an escape from that. When you own your own business there is no escaping bad clients. They will haunt you and make you feel like a prisoner in your own working space!
 
@@ -32,6 +32,6 @@ The problem is most VAs get overwhelmed because they have allowed the numbers to
 
 The Association of Virtual Assistants is ready to assist you in getting a full book of business. We will remind you of your value, support you in the process, and keep you from getting overwhelmed.
 
-[Joining the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} also comes with its privileges and support specifically for you, the VA. Take advantage of all the privileges and benefits that come with being a VA!
+Joining the Association of Virtual Assistants also comes with its privileges and support specifically for you, the VA. Take advantage of all the privileges and benefits that come with being a VA!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

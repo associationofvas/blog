@@ -7,7 +7,7 @@ img: Part-1.jpeg # Add image post (optional)
 tags: starting virtualassistant vabusiness lifecycle # add tag
 ---
 
-In the last article, I shared the [life cycle of a virtual assistant](https://associationofvas.com/blog/the-life-cycle-of-a-virtual-assistant){:target="_blank"}. Now I’ll begin covering the life cycle in more depth. When you think about starting a virtual assistant business, you need to determine if being a Virtual Assistant is right for you. There are several key questions to ask yourself.
+In the last article, I shared the [life cycle of a virtual assistant]({{ site.baseurl }}/the-life-cycle-of-a-virtual-assistant). Now I’ll begin covering the life cycle in more depth. When you think about starting a virtual assistant business, you need to determine if being a Virtual Assistant is right for you. There are several key questions to ask yourself.
 
 This stage of being a VA is often associated with the beginning of a career, but it can come at any time. Every time you transition in business, add a new service, diversify your income, or begin working with new clients you are, in fact, starting a new phase of your virtual assistant business. You must ask yourself these questions. Sometimes they can be answered quickly and other times it requires much more reflection.
 
@@ -30,7 +30,7 @@ Plus, not everyone who has been an assistant has had the pleasure of assisting a
 
 If you understand and truly enjoy the act of assisting starting a virtual assistant business is an excellent career path.
 
-The [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"} supports the life cycle of VAs in all stages of their career and stands by to support you wherever you are in the process. We invite you to [join now](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} as a founding member and discuss your opportunities and options further.
+The [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} supports the life cycle of VAs in all stages of their career and stands by to support you wherever you are in the process. We invite you to join now as a founding member and discuss your opportunities and options further.
 
 You are not alone and don’t have to make isolated decisions. The members of AVA look forward to providing with you with answers to questions you didn’t even know to ask. Life has an uncanny way of providing your next opportunity in the form of a challenge and the AVA is here to provide education, training, perspectives, and a forum of peers who have gone and are going through similar experiences.
 

@@ -22,8 +22,8 @@ Here are some of the most common steps:
 
 Don’t worry. You don’t have to go through this all by yourself. There are numerous professionals to help you! [Profit First](https://profitfirstbook.com/){:target="_blank"} is a trusted and recommended resource. You can start by reading the book, find a Profit First professional who specializes in serving a business just like yours, and you might even decide to become a Profit First professional!
 
-Through it all, you’re not alone. Join the [Association of Virtual Assistants](https://associationofvas.com/){:target="_blank"} and create a successful VA where retiring your business will be the dream you hoped it would be!
+Through it all, you’re not alone. Join the [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} and create a successful VA where retiring your business will be the dream you hoped it would be!
 
-The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. [Join](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} the AVA now to get your support.
+The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. Join the AVA now to get your support.
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

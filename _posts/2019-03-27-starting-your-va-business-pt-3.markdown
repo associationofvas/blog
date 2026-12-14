@@ -7,7 +7,7 @@ img: p3.jpg # Add image post (optional)
 tags: lifecycle virtualassistant startingyourvabusiness vabusiness # add tag
 ---
 
-Whether you start your VA business with clients or from ground zero, congratulations! You did it! You have taken your life and destiny into your own hands and the [Association of Virtual Assistants](https://associationofvas.com){:target="_blank"} looks forward to support you in the journey.
+Whether you start your VA business with clients or from ground zero, congratulations! You did it! You have taken your life and destiny into your own hands and the [Association of Virtual Assistants](https://associationofvas.github.io/){:target="_blank"} looks forward to support you in the journey.
 
 We don’t want this feeling of excitement to end for you. Your sole focus should be on getting clients and earning money. The #1 question VAs at all stages of their career have is, “Where do I find my clients?” There are many opportunities and well meaning individuals to cause you to lose your focus. However, there is no greater threat to losing focus than not having enough or earning enough money.
 
@@ -39,6 +39,6 @@ Starting your VA business is about making money and quickly. These steps can be 
 This is just the beginning of many other doors to be opened. The AVA will be with you each and every step of the way!
 
 
-The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. [Join](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} the AVA now to get your support.
+The Association of Virtual Assistants is here for you today, tomorrow, and at every stage of your career. Join the AVA now to get your support.
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

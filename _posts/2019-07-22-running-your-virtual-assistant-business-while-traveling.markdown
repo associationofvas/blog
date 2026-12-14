@@ -43,4 +43,4 @@ Traveling the world while working can be an amazing experience as long as you pl
 Running your virtual assistant business during the summer while traveling might become something you love so much you become a summer chaser like me! Or maybe it inspires you to just create that summer feeling year round. However, you like to enjoy the summer remember that you get to plan it now because you own your virtual assistant business!
 
 
-Want to know more about traveling and share your best tips? [Join the AVA now](https://associationofvas.com/){:target="_blank"} and become a part of the private Slack community!
+Want to know more about traveling and share your best tips? Join the AVA now and become a part of the private Slack community!

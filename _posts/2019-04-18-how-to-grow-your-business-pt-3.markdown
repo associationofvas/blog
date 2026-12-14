@@ -17,6 +17,6 @@ Don’t hesitate to ask for their feedback as well. Your clients most likely wan
 
 In the event you are discontinuing services and anticipate letting go of some of your clients, having an offboarding plan is key. You never want to burn bridges. Clients will thank you and continue to refer you if you serve them even in offboarding. It’s also a good practice to thank them for being a part of your company growth.
 
-When you [join the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} you have joined an association that can help organize, plan, and implement the growth of your business with much-needed resources. We are here to help you propel your business to new heights and cheer you on!
+When you join the Association of Virtual Assistants you have joined an association that can help organize, plan, and implement the growth of your business with much-needed resources. We are here to help you propel your business to new heights and cheer you on!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

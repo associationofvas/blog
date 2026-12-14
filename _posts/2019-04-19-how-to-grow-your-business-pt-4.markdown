@@ -9,9 +9,9 @@ tags: lifecycle vabusiness businessdevelopment businessgrowth # add tag
 
 In this series on how to grow your business we have covered:
 
-* The questions of [How to Grow Your Business](https://associationofvas.com/blog/how-to-grow-your-business-pt-1){:target="_blank"}
-* [New Services, Packages, & Pricing](https://associationofvas.com/blog/how-to-grow-your-business-pt-2){:target="_blank"}
-* [Keeping All Your Clients In Mind](https://associationofvas.com/blog/how-to-grow-your-business-pt-3){:target="_blank"}
+* The questions of [How to Grow Your Business]({{ site.baseurl }}/how-to-grow-your-business-pt-1)
+* [New Services, Packages, & Pricing]({{ site.baseurl }}/how-to-grow-your-business-pt-2)
+* [Keeping All Your Clients In Mind]({{ site.baseurl }}/how-to-grow-your-business-pt-3)
 
 Now we are going to jump into hiring support for yourself and your business. While your first inclination might be hiring support to help you assist clients, the first level of support should be for your own needs first. This could be either personal or for business. Let’s begin with personal needs.
 
@@ -27,6 +27,6 @@ While hiring VAs is definitely a way to save on the expense of having employees,
 
 There is no definitive right or wrong. However, there is a best case scenario for you and your business and asking yourself the right questions along with weighing your options will help ensure success each and every step of the way.
 
-Need more help and support in finding the right VAs for your business? When you [join the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} you have access to like-minded virtual assistants who you can partner with to help grow your business. You don’t just want to hire support. You want to hire the best and right support for your business. The AVA is here to help!
+Need more help and support in finding the right VAs for your business? When you join the Association of Virtual Assistants you have access to like-minded virtual assistants who you can partner with to help grow your business. You don’t just want to hire support. You want to hire the best and right support for your business. The AVA is here to help!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._

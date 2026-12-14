@@ -7,7 +7,7 @@ img: AVA-Sept.23-post.png # Add image post (optional)
 tags: # add tag
 ---
 
-Virtual assistants love their tools. We all have our favorites. There is no one right or wrong platform. There is, however, a platform that was created just for you - [Adminja](https://www.getadminja.com/avapro/){:target="_blank"}! This is productivity on steroids!
+Virtual assistants love their tools. We all have our favorites. There is no one right or wrong platform. There is, however, a platform that was created just for you - Adminja! This is productivity on steroids!
 
 Adminja is the all-in-one client management solution designed exclusively for virtual assistants. Believe me, this is important. Not all other software was designed for VAs and because it doesn’t address the needs specific to our unique challenges. If you charge by the hour or even pay your own team by the hour the time tracking feature Adminja offers is reason enough to sign up! There is nothing else better on the market.
 
@@ -25,4 +25,4 @@ Since Adminja was created for virtual assistants you bet it was designed especia
 
 I couldn’t possibly share with you all the productivity benefits that come with using Adminja but I have saved the best for last. Adminja listens to you! As the Founder & CEO of the Association of Virtual Assistants it is crucial that VAs have a place to be heard and we are that place. It’s also important that those we partner with do the same. Adminja’s Founder, Bryan Lewis, actively seeks out ways to improve, features to add, and tries to uncover more of what would make your life as a VA business owner easier.
 
-In fact, the AVA is so impressed with Adminja that we have partnered with them on exclusive benefits just for AVA members. When you join the AVA you get a free 90-day trial! The [Adminja AVA Pro Plan](https://www.getadminja.com/avapro/){:target="_blank"} can’t be beat and it is our best productivity tip for virtual assistants everywhere!
+In fact, the AVA is so impressed with Adminja that we have partnered with them on exclusive benefits just for AVA members. When you join the AVA you get a free 90-day trial! The Adminja AVA Pro Plan can’t be beat and it is our best productivity tip for virtual assistants everywhere!

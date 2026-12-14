@@ -21,6 +21,6 @@ Active listening is more than not speaking. It’s also about not thinking about
 
 Listening makes you more productive from the beginning by uncovering potential misunderstandings and by even asking better questions that force the other party to really think about how they are communicating knowing that you are listening - actively.
 
-I’m excited to share Chris Dyer’s webinar, [Listening Is Sexy](https://www.dropbox.com/s/0mxmtjndtr4iphh/Listening%20is%20Sexy-20190213%201902-1.mp4?dl=0){:target="_blank"}. Not only will he go over the different types of listening strategies and how this is so important to make people feel heard, he also covers the different types of meetings to have that support each one.
+I’m excited to share Chris Dyer’s webinar, Listening Is Sexy. Not only will he go over the different types of listening strategies and how this is so important to make people feel heard, he also covers the different types of meetings to have that support each one.
 
 Follow Chris on [LinkedIn](https://www.linkedin.com/in/chrisdyer7/){:target="_blank"} to be notified of all his amazing webinars like this one.

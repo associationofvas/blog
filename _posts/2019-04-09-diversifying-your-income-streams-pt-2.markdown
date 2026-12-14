@@ -22,6 +22,6 @@ To keep it simple, write down what you are earning right now and then add an add
 The Association of Virtual Assistants knows that your knowledge is not only powerful it’s valuable. How you serve having been serving your clients all these years was preparing you to take on the next role in your career which also adds to your bottom line. Don’t just grow your business grow your wallet!
 
 
-When you [join the Association of Virtual Assistants](https://thevirtualbusinesssummit.thrivecart.com/ava-membership/){:target="_blank"} we’ll help you find those other income streams, set price points, support your launch, and tell others about your services. Take advantage of all the privileges and benefits that come with being a member of the  AVA!
+When you join the Association of Virtual Assistants we’ll help you find those other income streams, set price points, support your launch, and tell others about your services. Take advantage of all the privileges and benefits that come with being a member of the  AVA!
 
 _Be sure to follow us on [FB](https://www.facebook.com/Association-of-Virtual-Assistants-415696612306842/){:target="_blank"}, [IG](https://www.instagram.com/associationofvas/){:target="_blank"}, and [LinkedIn](https://www.linkedin.com/company/associationofvirtualassistants/){:target="_blank"} to stay up on the latest news. If you enjoyed this article we’d be honored if you shared it with your colleagues, family, and friends._
